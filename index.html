@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Queuer</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div><p class="eyebrow">Hands-off queue management</p><h1>QR queueing for any business</h1><p>Generate a QR code, let customers join from their phones, and notify them by email plus SMS/WhatsApp when they are two numbers away and when it is their turn.</p></div>
+        <div class="stat"><strong id="waitingCount">0</strong><span>waiting now</span></div>
+      </section>
+      <div class="grid">
+        <section class="card"><h2>▣ Business QR setup</h2><form id="businessForm" class="stack"><label>Business name<input name="businessName" /></label><label>Location / counter<input name="locationName" /></label><button>Generate queue QR</button></form><img id="qr" class="qr" alt="Queue QR code" /><p class="muted">Scan URL: <span id="joinUrl"></span></p></section>
+        <section class="card"><h2>✉ Customer join form</h2><form id="joinForm" class="stack"><label>Name<input name="name" required /></label><label>Phone with country code<input name="phone" placeholder="+14155552671" required /></label><label>Email<input name="email" type="email" required /></label><label>Optional pax number<input name="pax" type="number" min="1" max="99" value="1" /></label><button id="joinButton">Join queue</button></form><p id="message" class="notice" hidden></p></section>
+      </div>
+      <section class="card"><h2>🔔 Live queue</h2><div class="actions"><button id="notifyButton">Send due notifications (0)</button><button id="callNextButton" class="secondary">Call next / mark served</button></div><div id="queue" class="queue"></div></section>
+      <section class="card"><h2>✓ Notification audit trail</h2><div id="auditLog"></div></section>
+    </main>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "queuer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "build": "node scripts/build.js",
+    "test": "node --test",
+    "verify:archive": "node scripts/verify-archive.js",
+    "vercel-build": "npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
